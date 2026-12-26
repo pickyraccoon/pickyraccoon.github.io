@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picky Raccoon</title>
+<meta name="description" content="Picky Raccoon makes small, quiet games. The first one is TinyGrid: 32 puzzle and arcade games in one app.">
+<meta property="og:title" content="Picky Raccoon">
+<meta property="og:description" content="Small, quiet games. The first one is TinyGrid.">
+<meta property="og:image" content="https://pickyraccoon.github.io/img/share.png">
+<link rel="icon" href="img/favicon.png">
+<style>
+  :root { color-scheme: light dark; --paper: #EAE6DB; --tray: #DBD6C9; --ink: #33373D; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #1C1F23; --tray: #282C31; --ink: #E2DED4; } }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 Inter, system-ui, sans-serif; }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:focus-visible, .shots:focus-visible { outline: 3px solid #F0B432; outline-offset: 4px; }
+  h1, h2 { line-height: 1.05; letter-spacing: -.02em; font-weight: 800; margin: 0; }
+  p { margin: 0; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding-inline: max(5vw, 20px); }
+  header { background: #121216; color: #F8F6F1; }
+  header .wrap { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: 24px; padding-block: 24px; }
+  header img { display: block; width: 100%; height: auto; }
+  h1 { font-size: clamp(44px, 7.5vw, 84px); }
+  header p { font-size: 21px; margin-top: 20px; }
+  .game { display: grid; grid-template-columns: auto 1fr; gap: 20px 28px; align-items: center; padding-block: 72px 36px; }
+  .game img { width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 0 0 3px var(--tray); }
+  h2 { font-size: clamp(34px, 5vw, 52px); }
+  .soon { font-weight: 600; margin-top: 10px; }
+  .game .text { grid-column: 1 / -1; max-width: 62ch; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; margin: 0; list-style: none;
+    --side: calc(max(0px, (100vw - 1120px) / 2) + max(5vw, 20px)); padding: 4px var(--side) 24px; scroll-padding-inline: var(--side); }
+  .shots li { flex: none; width: min(250px, 64vw); scroll-snap-align: start; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 16px; }
+  footer { background: var(--tray); margin-top: 56px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-block: 28px; }
+  footer a { padding-block: 8px; overflow-wrap: anywhere; }
+  @media (max-width: 640px) {
+    header .wrap { grid-template-columns: 1fr; gap: 0; padding-block: 8px 48px; }
+    header img { order: -1; max-width: 400px; margin: 0 auto; }
+    .game { padding-top: 48px; gap: 20px; }
+    .game img { width: 84px; height: 84px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>Picky Raccoon</h1>
+      <p>We make small, quiet games.</p>
+    </div>
+    <img src="img/raccoon.svg" width="1024" height="1024" alt="The head of a raccoon, made of grey polygons">
+  </div>
+</header>
+<main>
+  <div class="wrap game">
+    <img src="img/tinygrid.png" width="256" height="256" alt="">
+    <div>
+      <h2>TinyGrid</h2>
+      <p class="soon">Coming soon to Google Play</p>
+    </div>
+    <p class="text">32 calm puzzle and arcade games in one small app. Open one, understand it in a moment, play for two minutes or for an hour. No ads, no purchases, no accounts, and it works without the internet.</p>
+  </div>
+  <ul class="shots" tabindex="0" aria-label="Pictures of TinyGrid">
+    <li><img src="img/1-menu.webp" width="540" height="960" alt="32 small games in one place: the list of games"></li>
+    <li><img src="img/2-perimeter.webp" width="540" height="960" alt="Puzzles that make you think: Perimeter"></li>
+    <li><img src="img/3-flood.webp" width="540" height="960" alt="A little harder with every level: Flood"></li>
+    <li><img src="img/4-golf.webp" width="540" height="960" alt="60 holes of mini golf"></li>
+    <li><img src="img/5-connect.webp" width="540" height="960" alt="Understood in a moment: Connect"></li>
+    <li><img src="img/6-merge.webp" width="540" height="960" alt="Light or dark, as you like it: 2048"></li>
+    <li><img src="img/7-hockey.webp" width="540" height="960" alt="Two players, one phone: Air Hockey"></li>
+    <li><img src="img/8-drops.webp" width="540" height="960" alt="Always one more record to beat: Drops"></li>
+  </ul>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="mailto:pickyraccoonapps@gmail.com">pickyraccoonapps@gmail.com</a>
+    <a href="tinygrid/privacy.html">Privacy policy of TinyGrid</a>
+  </div>
+</footer>
+</body>
+</html>
